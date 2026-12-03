@@ -10,10 +10,10 @@
 export const SUPABASE_CONFIG = {
   url:
     import.meta.env.VITE_SUPABASE_URL?.trim() ||
-    'https://TU-PROYECTO.supabase.co',
+    'https://vdwivdvrsvkgumdqxqay.supabase.co',
   anonKey:
     import.meta.env.VITE_SUPABASE_ANON_KEY?.trim() ||
-    'TU_SUPABASE_ANON_KEY_AQUI',
+    'sb_publishable_5kA3kjPEWGXYHa3uNeNaIQ_yr7XmWKP',
 } as const;
 
 export const STORAGE_BUCKETS = {
